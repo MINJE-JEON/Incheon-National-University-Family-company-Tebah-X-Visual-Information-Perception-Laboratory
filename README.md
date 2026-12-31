@@ -18,7 +18,5 @@ Collaborative research and development focused on underwater hand perception, bu
 
 ```text
 ├── README.md
-└── video/          # Selected non-confidential preview / demo clips (e.g., compressed MP4)
-## Demo
-
-[Underwater Hand Joint Demo (video/sky1_25mb.mp4)](video/sky1_25mb.mp4)
+└── video/
+    └── sky1_25mb.mp4   # Selected non-confidential preview / demo clip
