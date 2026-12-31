@@ -21,6 +21,7 @@ Collaborative research and development focused on underwater hand perception, bu
 └── video/
     ├── sky1_demo.gif     # Short animated preview for README
     └── sky1_25mb.mp4   # Compressed demo clip (under 25 MB)
+'''
 ## Demo
 
 ![Underwater Hand Joint Demo](video/sky1_demo.gif)
