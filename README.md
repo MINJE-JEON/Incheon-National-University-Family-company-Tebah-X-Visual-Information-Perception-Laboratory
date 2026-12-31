@@ -1,7 +1,7 @@
 # Incheon-National-University-Family-company-Tebah-X-Visual-Information-Perception-Laboratory
 
 **Incheon National University (Industry-Academic Cooperation / Family Company: Tebah)** × **Visual Information Perception Laboratory**
-
+September 2025 – December 2025 · 4 months
 > **Notice on Code & Asset Availability**  
 > This repository is part of an industry–academia / family-company collaboration with **Tebah**. Due to company confidentiality, IP, and project agreements, **source code, training scripts, model weights, and raw/labeled datasets cannot be publicly released** in this repository.
 
